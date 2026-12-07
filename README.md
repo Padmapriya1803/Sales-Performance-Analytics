@@ -39,4 +39,5 @@ Project Structure
 - `05_INSIGHTS` – Business insights and recommendations
 
 Conclusion
+
 This project demonstrates how data analysis and visualization can transform raw sales data into meaningful business insights and support better business decisions.
